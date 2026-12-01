@@ -1,71 +1,84 @@
+<div align="center">
+
 # 🏛️ Royal History — ইতিহাসের এই দিনে
 
-### প্রতিদিনের ঐতিহাসিক ঘটনা, বাংলাদেশ ও বিশ্ব ইতিহাসের মোড় ঘোরানো অধ্যায়ের স্বয়ংক্রিয় কার্ড জেনারেশন প্ল্যাটফর্ম।
-**লাইভ ওয়েবসাইট:** [https://royal-technologies.github.io/Royal-History/](https://royal-technologies.github.io/Royal-History/)  
-**কারিগরি সহায়তায়:** [Royal Technologies](https://www.royaltechbd.com/)
+**প্রতিদিনের ঐতিহাসিক ঘটনা, বাংলাদেশ ও বিশ্ব ইতিহাসের মোড় ঘোরানো অধ্যায়ের স্বয়ংক্রিয় ১০৮০×১০৮০ কার্ড ও ডিজিটাল আর্কাইভ প্ল্যাটফর্ম।**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen?logo=github&logoColor=white)](https://royal-technologies.github.io/Royal-History/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Database: SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Renderer](https://img.shields.io/badge/Renderer-1080%C3%971080%20PNG-E34F26)](https://github.com/Brooooooklyn/canvas)
-[![GitHub Actions](https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Website](https://img.shields.io/badge/Website-royaltechbd.com-D4AF37)](https://www.royaltechbd.com/)
+<p>
+  <a href="https://royal-technologies.github.io/Royal-History/">
+    <img src="https://img.shields.io/badge/Live_Website-GitHub_Pages-065f46?style=for-the-badge&logo=github&logoColor=white" alt="Live Website" />
+  </a>
+  <a href="https://www.royaltechbd.com">
+    <img src="https://img.shields.io/badge/Royal_Technologies-royaltechbd.com-D4AF37?style=for-the-badge" alt="Royal Technologies" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-047857?style=for-the-badge" alt="MIT License" />
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Verified_Events-1%2C040%2B-10B981?style=flat-square" alt="Verified Events" />
+  <img src="https://img.shields.io/badge/Calendar_Coverage-366_Days_(0_Empty)-0284C7?style=flat-square" alt="Calendar Coverage" />
+  <img src="https://img.shields.io/badge/Card_Styles-200_(20x10)-B45309?style=flat-square" alt="200 Card Styles" />
+  <img src="https://img.shields.io/badge/Node.js-22%2B-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 22+" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Automation-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+<br />
+
+<a href="cards/today.png">
+  <img src="cards/today.png" alt="Royal History — আজকের ইতিহাস কার্ড" width="440" />
+</a>
+
+*চিত্র: প্রতিদিন স্বয়ংক্রিয়ভাবে প্রকাশিত আজকের ১০৮০×১০৮০ ইতিহাস কার্ড (`cards/today.png`)*
+
+</div>
 
 ---
 
-## 🌟 প্রজেক্টের পরিচিতি (Overview)
+## 🌟 প্রজেক্ট পরিচিতি (Overview)
 
-**Royal History (রয়েল হিস্ট্রি)** হলো একটি সম্পূর্ণ স্বয়ংক্রিয় ঐতিহাসিক কার্ড জেনারেশন ও আর্কাইভ প্ল্যাটফর্ম। এটি প্রতিদিনের ক্যালেন্ডার তারিখ অনুযায়ী—
-1. **📜 ইতিহাসের এই দিনে (On This Day in History):** সাধারণ আন্তর্জাতিক ও স্মরণীয় ঐতিহাসিক অধ্যায়।
-2. **🇧🇩 বাংলাদেশ (Bangladesh History):** ভাষা আন্দোলন, মুক্তিযুদ্ধ, সংবিধান, জাতীয় অর্জন ও সূর্যসন্তানদের আত্মত্যাগ।
-3. **🌍 বিশ্ব (World History):** বিশ্বযুদ্ধ, বিপ্লব, মহাকাশ অভিযান, বিজ্ঞান ও প্রযুক্তি এবং আন্তর্জাতিক সনদ।
+**Royal History (রয়েল হিস্ট্রি)** একটি সম্পূর্ণ স্বয়ংক্রিয় ঐতিহাসিক কার্ড জেনারেশন ও ডিজিটাল আর্কাইভ প্ল্যাটফর্ম। এটি লিপ ইয়ারসহ গ্রেগরিয়ান ক্যালেন্ডারের **৩৬৬ দিনের প্রতিটির জন্য** যাচাইকৃত ঐতিহাসিক ঘটনা সংরক্ষণ করে এবং প্রতিদিন **১০৮০×১০৮০ পিক্সেল** সোশ্যাল-রেডি কার্ড ও প্রস্তুত ক্যাপশন তৈরি করে।
 
-এই ৩টি ক্যাটাগরি থেকে স্মার্ট রোটেশনের মাধ্যমে স্বয়ংক্রিয়ভাবে আকর্ষণীয় **১০৮০×১০৮০ পিক্সেল** সোশ্যাল মিডিয়া পোস্ট কার্ড তৈরি করে। 
+| ক্যাটাগরি | কোড | বিষয়বস্তু ও পরিসর | সংরক্ষিত ঘটনা |
+|:---|:---|:---|:---:|
+| 🇧🇩 **বাংলাদেশ ইতিহাস** | `bangladesh` | ভাষা আন্দোলন, মহান মুক্তিযুদ্ধ, সংবিধান, জুলাই বিপ্লব, জাতীয় অর্জন ও সূর্যসন্তানদের আত্মত্যাগ | **৪১৫+** |
+| 🌍 **বিশ্ব ইতিহাস** | `world` | বিশ্বযুদ্ধ, বৈজ্ঞানিক আবিষ্কার, মহাকাশ অভিযান, বিশ্ব রাজনীতি, সনদ ও সভ্যতার মাইলফলক | **৬২৫+** |
 
-* 🌐 **লাইভ ওয়েব ডিরেক্টরি:** [https://royal-technologies.github.io/Royal-History/](https://royal-technologies.github.io/Royal-History/)
-* 🏷️ **প্রতিষ্ঠাতা ও কারিগরি সহায়তা:** [Royal Technologies](https://www.royaltechbd.com/)
-
-এটি ফেসবুক, ইনস্টাগ্রাম, লিংকডইন, হোয়াটসঅ্যাপ চ্যানেল ও এক্স (টুইটার)-এ সরাসরি শিডিউল করার জন্য রেডি ক্যাপশন সহ `today.png` এবং `today.json` আউটপুট দেয়।
+> [!NOTE]
+> ৩৬৬ দিনের প্রতিটি দিনেই **কমপক্ষে ২ থেকে ৩+টি** করে যাচাইকৃত ঐতিহাসিক ঘটনা রয়েছে — পুরো ক্যালেন্ডারে **০টি ফাঁকা দিন** এবং **০টি ডুপ্লিকেট**।
 
 ---
 
-## ✨ মূল সুবিধাসমূহ (Key Features)
+## ✨ মূল বৈশিষ্ট্যসমূহ (Key Features)
 
-* 📅 **ক্যালেন্ডার ও ইভেন্ট-বেসড স্মার্ট সিলেকশন:**
-  - প্রতিদিনের নির্দিষ্ট তারিখের (দিন ও মাস) সাথে মিলিয়ে স্বয়ংক্রিয়ভাবে প্রাসঙ্গিক ঐতিহাসিক ঘটনা বাছাই করে।
-  - নির্দিষ্ট দিনে একাধিক ঘটনা থাকলে স্মার্ট রোটেশনের মাধ্যমে কম ব্যবহৃত (`used_count ASC`) ঘটনাকে প্রাধান্য দেওয়া হয়।
-* 📜 **মাল্টি-ইভেন্ট কার্ড আর্কিটেকচার (Multi-Event Layout):**
-  - কার্ডের শীর্ষে তারিখ হলো মূল হিরো ব্যানার (`📅 ৫ নভেম্বর — ইতিহাসের পাতায় আজকের দিন`)।
-  - একই কার্ডে আজকের দিনের একাধিক (২–৩টি) ঐতিহাসিক ঘটনা সুন্দর রো আকারে সুষম ও শালীন সাল ব্যাজ (`[১৬০৫ খ্রিস্টাব্দ]`, `[১৯৭৪]`) সহ সাজানো হয়।
-* 🎨 **২০০টি ভিন্ন ডিজাইনের জাদু (২০টি লেআউট আর্কিটেকচার × ১০টি রয়্যাল কালার থিম):**
-  - **১০টি আর্কিটেকচারাল ফ্রেম:** মেহরাব আর্চ, রাজকীয় মিনিমাল, জ্যামিতিক রজেট ও মান্ডালা, প্রাচীন পাণ্ডুলিপি, অটোমান ইজনিক টাইলস, রাজকীয় স্তম্ভ ও তোরণ, হিলাল ও গ্যালাক্সি, আন্দালুসীয় আলহামব্রা, আটকোণা মেডেলিয়ন এবং কাবার গিলাফ স্বর্ণসূত্র ফিতা।
-  - **১০টি শৈল্পিক সিনিক ব্যাকগ্রাউন্ড (ক্যানভাস আর্ট):** 
-    1. *গোধূলি বেলার পাহাড় (Mountain Twilight)*
-    2. *ভিন্টেজ কাবা পাণ্ডুলিপি (Kaaba Vintage Sketch)*
-    3. *কাঠের রেহাল ও প্রাচীন গ্রন্থ স্টুডিও (Rehal Studio)*
-    4. *তারকাময় মরুভূমি (Desert Dunes & Stars)*
-    5. *সোনালী সূর্যাস্ত মেঘমালা (Golden Sunset Clouds)*
-    6. *গোধূলি মনুমেন্ট ও গম্বুজ (Dome at Dusk)*
-    7. *শ্যামলিম প্রাঙ্গণ (Emerald Sanctuary)*
-    8. *শুভ্র আইভরি ও সোনা (Alabaster Minimal Gold)*
-    9. *রক্তিম দামেস্ক দিগন্ত (Crimson Dusk Horizon)*
-    10. *কাবার কালো রেশম (Kiswah Midnight Silk)*
-  - **১০টি রয়্যাল কালার থিম (Royal Noor-এর মতো):** Royal Emerald, Midnight Navy, Imperial Black, Warm Parchment, Royal Maroon, Ottoman Turquoise, Desert Amber, Amethyst Violet, Andalusian Mihrab, Classic Ivory।
-* 🔤 **নিখুঁত বাংলা টাইপোগ্রাফি ও জিরো গ্লিফ বক্স:**
-  - খাঁটি ভেক্টর জ্যামিতি (`drawCompassRose`, `drawVintageCorner`, `drawLaurelBranch`) ব্যবহারের কারণে কোনো ডিভাইসে গ্লিফ বা বক্স (`□`) আসার সুযোগ নেই।
-  - ফন্ট প্রদর্শনের জন্য অফলাইন **Hind Siliguri** ফন্ট সংকলিত।
-* 📤 **সোশ্যাল শেয়ার ও ক্যাপশন ইঞ্জিন:**
-  - এক ক্লিকে সম্পূর্ণ প্রস্তুত ক্যাপশন কপি (সাল, বিস্তারিত পটভূমি, ঐতিহাসিক গুরুত্ব, স্থান, তথ্যসূত্র ও হ্যাশট্যাগ সহ)।
-  - মোবাইল ও ডেস্কটপে সরাসরি ইমেজ শেয়ার সুবিধা।
-* 🛡️ **গিটহাব ৬০-দিনের ল্যাপস প্রিভেনশন (Keepalive Engine):**
-  - গিটহাবের নিয়ম অনুযায়ী ৬০ দিন নিষ্ক্রিয় থাকলে ক্রন শিডিউলার বন্ধ হয়ে যায়। রয়েল হিস্ট্রিতে প্রতিদিনের অটো-কমিট ছাড়াও একটি ব্যাকআপ `keepalive.yml` রয়েছে যা প্রতি সপ্তাহে চেক করে ৬০ দিনের টাইমার স্বয়ংক্রিয়ভাবে রিসেট করে দেয়।
-* 🌐 **মডার্ন ওয়েব ইন্টারফেস (`index.html`):**
-  - তাৎক্ষণিক লাইভ সার্চ (শিরোনাম, সাল, কীওয়ার্ড)।
-  - ক্যাটাগরি ফিল্টারিং (ইতিহাসের এই দিনে, বাংলাদেশ, বিশ্ব)।
-  - মাসভিত্তিক ক্যালেন্ডার ড্রপডাউন এবং ইভেন্ট টাইপ ফিল্টার।
-  - ডার্ক ও লাইট মোড টগল।
-  - যেকোনো ঘটনার ১০৮০×১০৮০ ইমেজ ডাউনলোড।
+* 📅 **স্মার্ট ক্যালেন্ডার ও রোটেশন ইঞ্জিন:** প্রতিদিনের নির্দিষ্ট তারিখ ও মাস অনুযায়ী ডাটাবেজ থেকে কম ব্যবহৃত (`used_count ASC`) ও অগ্রাধিকারপ্রাপ্ত ঘটনা নির্বাচন করে এবং বর্তমান সাল অনুযায়ী নতুন থেকে পুরনো ক্রমে সাজিয়ে দেখায়।
+* 📜 **মাল্টি-ইভেন্ট কার্ড লেআউট:** কার্ডের শীর্ষে আজকের তারিখ হিরো ব্যানার হিসেবে থাকে এবং একই কার্ডে একাধিক স্মরণীয় ঘটনা সাল ব্যাজ ও ক্যাটাগরি রংসহ (**বাংলাদেশ** — পান্না সবুজ, **বিশ্ব** — নীল) প্রদর্শিত হয়।
+* 🎨 **২০০টি অনন্য ভিজ্যুয়াল স্টাইল (`২০ লেআউট × ১০ রয়্যাল থিম`):** প্রতিদিন স্বয়ংক্রিয়ভাবে নতুন লেআউট ও রাজকীয় কালার থিমের সমন্বয়ে কার্ড তৈরি হয়।
+* 🔤 **নিখুঁত বাংলা টাইপোগ্রাফি:** অফলাইন **Hind Siliguri** ফন্ট ও ভেক্টর জ্যামিতির মাধ্যমে রেন্ডারিং হওয়ায় কোনো প্ল্যাটফর্মে ফন্ট বা গ্লিফ ভেঙে যায় না।
+* 📤 **ওয়ান-ক্লিক শেয়ার ও ক্যাপশন ইঞ্জিন:** ওয়েবসাইট থেকে সরাসরি আজকের অথবা যেকোনো ঘটনার ১০৮০×১০৮০ PNG ডাউনলোড, সরাসরি শেয়ার এবং প্রস্তুত ক্যাপশন কপি করা যায়।
+* 🌐 **ইন্টারেক্টিভ ওয়েব আর্কাইভ ([Live Site](https://royal-technologies.github.io/Royal-History/)):** লাইভ সার্চ, মাস-দিন ও ক্যাটাগরি ফিল্টারিং, ইভেন্ট টাইপ ফিল্টার, ডার্ক/লাইট মোড এবং কাস্টম কার্ড প্রিভিউ সুবিধা।
+
+<details>
+<summary>🖼️ <b>২০টি কার্ড লেআউট ও ১০টি রয়্যাল কালার থিমের পূর্ণ তালিকা দেখতে ক্লিক করুন</b></summary>
+
+<br />
+
+| আর্কিটেকচারাল ফ্রেম (১–১০) | সিনিক ব্যাকগ্রাউন্ড (১১–২০) | ১০টি রয়্যাল কালার থিম |
+|:---|:---|:---|
+| `mihrab-arch` (মেহরাব আর্চ তোরণ) | `scenic-mountain-twilight` (গোধূলি পাহাড়) | `royal-emerald` (পান্না সবুজ) |
+| `royal-minimal` (রাজকীয় মিনিমালিজম) | `scenic-kaaba-parchment` (ভিন্টেজ পাণ্ডুলিপি) | `midnight-navy` (গভীর নীলকান্ত) |
+| `geometric-mandala` (জ্যামিতিক রজেট) | `scenic-rehal-quran` (কাঠের রেহাল ও গ্রন্থ) | `imperial-black` (কাবার গিলাফ ব্ল্যাক) |
+| `illuminated-manuscript` (প্রাচীন পাণ্ডুলিপি) | `scenic-desert-stars` (তারকাময় মরুভূমি) | `warm-parchment` (ভিন্টেজ পাণ্ডুলিপি লাইট) |
+| `iznik-tiles` (অটোমান ইজনিক টাইলস) | `scenic-golden-clouds` (সোনালী সূর্যাস্ত) | `royal-maroon` (দামেস্ক ভেলভেট লাল) |
+| `architectural-pillars` (রাজকীয় স্তম্ভ) | `scenic-mosque-dusk` (গোধূলি গম্বুজ) | `ottoman-turquoise` (তোপকাপি ফিরোজা) |
+| `celestial-crescent` (হিলাল ও গ্যালাক্সি) | `scenic-medina-sanctuary` (শ্যামলিম প্রাঙ্গণ) | `desert-amber` (জাফরান স্বর্ণ) |
+| `alhambra-palace` (আন্দালুসীয় আলহামব্রা) | `scenic-alabaster-gold` (শুভ্র আইভরি ও সোনা) | `amethyst-violet` (প্রশান্ত বেগুনি) |
+| `octagram-medallion` (আটকোণা মেডেলিয়ন) | `scenic-crimson-horizon` (রক্তিম দামেস্ক দিগন্ত) | `andalusian-mihrab` (কর্ডোবা স্থাপত্য) |
+| `kiswah-gold-ribbon` (স্বর্ণসূত্র ফিতা) | `scenic-kiswah-night` (কালো রেশম ও সোনা) | `classic-ivory` (শুভ্র আইভরি লাইট) |
+
+</details>
 
 ---
 
@@ -73,143 +86,111 @@
 
 ```text
 Royal History/
-├── index.html                   # সাধারণ দর্শকদের জন্য ভিউয়ার পেজ (Read-Only)
-├── admin.html                   # 🔒 লোকালহোস্ট অ্যাডমিন প্যানেল (Strict Localhost Only)
-├── package.json                 # কনফিগারেশন ও স্ক্রিপ্টসমূহ
-├── .gitignore                   # গিট ইগনোর
+├── index.html                   # পাবলিক ওয়েব আর্কাইভ ও লাইভ কার্ড ভিউয়ার
+├── admin.html                   # 🔒 লোকালহোস্ট অ্যাডমিন ড্যাশবোর্ড
+├── package.json                 # ডিপেন্ডেন্সি ও NPM স্ক্রিপ্টসমূহ
 ├── assets/
-│   ├── css/style.css            # আধুনিক রেসপনসিভ হিস্টোরিক্যাল স্টাইল
-│   ├── js/app.js                # ফ্রন্টএন্ড ইন্টারেকশন ও রেন্ডারিং
-│   └── fonts/                   # অফলাইন ফন্ট (Hind Siliguri)
+│   ├── css/style.css            # আধুনিক রেসপনসিভ ডার্ক/লাইট স্টাইলশিট
+│   ├── js/app.js                # লাইভ সার্চ, ফিল্টার ও ক্যানভাস এক্সপোর্ট
+│   └── fonts/                   # অফলাইন ফন্ট (Hind Siliguri Regular & Bold)
 ├── api/
-│   └── admin.php                # Laragon PHP লোকাল এপিআই
+│   └── admin.php                # Laragon PHP লোকাল অ্যাডমিন API
 ├── database/
-│   ├── royal_history.sqlite     # মূল SQLite ডাটাবেজ
-│   ├── schema.sql               # টেবিল ও ইনডেক্স স্ট্রাকচার
-│   ├── seed-history.json        # প্রাথমিক বাছাইকৃত ঐতিহাসিক ঘটনা
-│   ├── items.json               # ফ্রন্টএন্ডের জন্য অটো-সিঙ্ক JSON
-│   └── imports.json             # নতুন ডাটা বাল্ক আপলোডের ফাইল (ঐচ্ছিক)
+│   ├── royal_history.sqlite     # মূল SQLite ডাটাবেজ (১,০৪০+ ঘটনা)
+│   ├── items.json               # ওয়েব ফ্রন্টএন্ডের জন্য সিঙ্ককৃত JSON
+│   ├── schema.sql               # ডাটাবেজ টেবিল ও ইনডেক্স স্ট্রাকচার
+│   └── seeds/                   # ১২ মাসের ৩৬৬ দিনের ঐতিহাসিক JSON সিড
 ├── templates/
-│   └── history-card.js          # ১০৮০×১০৮০ রয়েল হিস্ট্রি ক্যানভাস ইঞ্জিন
+│   └── history-card.js          # ১০৮০×১০৮০ ক্যানভাস রেন্ডারিং ইঞ্জিন (২০০ স্টাইল)
 ├── scripts/
 │   ├── admin-server.js          # লোকাল অ্যাডমিন সার্ভার (127.0.0.1:3400)
 │   ├── db.js                    # SQLite ডাটাবেজ অ্যাডাপ্টার
-│   ├── init-db.js               # ডাটাবেজ ইনিশিয়ালাইজেশন
-│   ├── generate-history.js      # আজকের কার্ড রেন্ডারিং ইঞ্জিন
-│   ├── import-data.js           # বাল্ক ডাটা ইমপোর্টার
-│   ├── setup-scheduler.ps1      # Windows টাস্ক শিডিউলার সেটআপ
-│   └── trigger-history.ps1      # লোকাল শিডিউলার ট্রিগার
+│   ├── generate-history.js      # দৈনিক কার্ড, ক্যাপশন ও JSON জেনারেটর
+│   ├── audit-calendar.js        # ৩৬৬ দিনের ক্যালেন্ডার কাভারেজ অডিটর
+│   ├── import-data.js           # বাল্ক JSON ইমপোর্টার
+│   └── import-seed-json.js      # ডুপ্লিকেট-মুক্ত সিড ইমপোর্টার
 ├── cards/
-│   ├── today.png                # আজকের জেনারেটেড পোস্ট ইমেজ
-│   ├── today.json               # ক্যাপশন ও মেটাডাটা
-│   ├── today-data.js            # ব্রাউজার ফলব্যাক ডেটা
-│   └── RH-YYYYMMDD-XXXX.png     # হিস্ট্রি আর্কাইভ
+│   ├── today.png                # আজকের সর্বশেষ ১০৮০×১০৮০ পোস্ট কার্ড
+│   ├── today.json               # ISO date ("YYYY-MM-DD"), ক্যাপশন ও মেটাডাটা
+│   ├── today-data.js            # ফ্রন্টএন্ড দ্রুত লোডিং ডেটা স্ক্রিপ্ট
+│   └── RH-YYYYMMDD-XXXX.png     # প্রতিদিনের সংরক্ষিত কার্ড আর্কাইভ
 └── .github/workflows/
-    ├── daily-history.yml        # প্রতিদিন ভোরে অটো-জেনারেটর
-    └── keepalive.yml            # ৬০ দিন নিষ্ক্রিয়তা প্রতিরোধক
+    └── daily-history.yml        # প্রতিদিন স্বয়ংক্রিয় কার্ড পাবলিশিং ওয়ার্কফ্লো
 ```
 
 ---
 
 ## 🚀 লোকাল রান ও কমান্ডসমূহ (Commands)
 
-### ১. লোকাল অ্যাডমিন ড্যাশবোর্ড ওপেন করা:
 ```bash
+# ১. ডিপেন্ডেন্সি ইনস্টল
+npm install
+
+# ২. লোকাল অ্যাডমিন ড্যাশবোর্ড চালু (http://127.0.0.1:3400/admin.html)
 npm run admin
-```
-> এটি ব্রাউজারে `http://127.0.0.1:3400/admin.html` চালু করবে। এখান থেকে আপনি সরাসরি SQLite ডাটাবেজে নতুন ঐতিহাসিক ঘটনা যুক্ত, এডিট ও ডিলিট করতে পারবেন এবং যেকোনো কার্ড ইনস্ট্যান্ট টেস্ট করতে পারবেন।
 
-### ২. আজকের কার্ড জেনারেট করা:
-```bash
+# ৩. আজকের কার্ড, ক্যাপশন ও JSON জেনারেট
 npm run generate
-```
 
-নির্দিষ্ট ক্যাটাগরি বা থিম দিয়ে টেস্ট করতে:
-```bash
-# শুধুমাত্র বাংলাদেশ ক্যাটাগরির কার্ড:
-node scripts/generate-history.js --category=bangladesh
+# ৪. নির্দিষ্ট থিম/লেআউট বা প্রিভিউ মোডে টেস্ট
+node scripts/generate-history.js --theme=royal-emerald --layout=kiswah-gold-ribbon --preview
 
-# শুধুমাত্র বিশ্ব ক্যাটাগরির কার্ড:
-node scripts/generate-history.js --category=world
-
-# নির্দিষ্ট থিমে কার্ড:
-node scripts/generate-history.js --theme=independence-emerald
-```
-
-### ৩. ডাটাবেজ ইনিশিয়ালাইজ / রিসেট:
-```bash
-npm run init-db
+# ৫. পুরো বছরের ৩৬৬ দিনের কাভারেজ অডিট
+node scripts/audit-calendar.js
 ```
 
 ---
 
-## 📥 নতুন ঐতিহাসিক ঘটনা যুক্ত করার নিয়ম
+## 🤖 সোশ্যাল অটোমেশন ও লাইভ ফিড (Automation)
 
-গিটহাব বা লাইভ ওয়েব থেকে বহিরাগত কেউ ডাটাবেজ পরিবর্তন করতে পারবে না। শুধুমাত্র আপনি আপনার লোকালহোস্ট থেকে ডাটা যুক্ত করতে পারবেন:
+যেকোনো সোশ্যাল মিডিয়া অটোমেশন টুল (Make, Zapier, n8n বা কাস্টম স্ক্রিপ্ট) নিচের Raw URL ব্যবহার করে প্রতিদিনের কার্ড ও ক্যাপশন স্বয়ংক্রিয়ভাবে সংগ্রহ করতে পারে। `today.json`-এর শীর্ষে স্ট্যান্ডার্ড `"date": "YYYY-MM-DD"` ফিল্ড রয়েছে, যা দিয়ে সহজেই আজকের তারিখ যাচাই করা যায়।
 
-### পদ্ধতি ১: লোকাল অ্যাডমিন প্যানেল থেকে (সবচেয়ে সহজ)
-1. টার্মিনালে রান করুন:
-   ```bash
-   npm run admin
-   ```
-   (অথবা লারাগনে সরাসরি `http://localhost/Github/Royal%20History/admin.html` ওপেন করুন)
-2. ফর্মে সাল, তারিখ, ক্যাটাগরি, শিরোনাম ও বিবরণ দিয়ে **"সংরক্ষণ করুন"** চাপুন।
-3. সরাসরি আপনার লোকাল SQLite ডাটাবেজে যুক্ত হয়ে যাবে!
+* 🖼️ **আজকের পোস্ট ইমেজ (Raw PNG):** [cards/today.png](https://raw.githubusercontent.com/Royal-Technologies/Royal-History/main/cards/today.png)
+* 📋 **আজকের ক্যাপশন ও মেটাডাটা (Raw JSON):** [cards/today.json](https://raw.githubusercontent.com/Royal-Technologies/Royal-History/main/cards/today.json)
 
-### পদ্ধতি ২: বাল্ক JSON ইমপোর্ট
-1. `database/imports.json` ফাইলে নতুন ইভেন্টের অ্যারে পেস্ট করুন:
-   ```json
-   [
-     {
-       "category": "bangladesh",
-       "event_type": "event",
-       "event_year": 1971,
-       "event_year_display": "১৯৭১ খ্রিস্টাব্দ",
-       "event_date": "৭ মার্চ",
-       "target_day": 7,
-       "target_month": 3,
-       "title": "বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ",
-       "summary": "রেসকোর্স ময়দানে বাঙালির স্বাধীনতার অমর দিকনির্দেশনা।",
-       "description": "১৯৭১ সালের ৭ই মার্চ রেসকোর্স ময়দানে বঙ্গবন্ধু স্বাধীনতার ডাক দেন...",
-       "significance": "বাঙালির মুক্তির সনদ ও ইউনেস্কো স্বীকৃত ঐতিহাসিক দলিল",
-       "location": "ঢাকা, বাংলাদেশ",
-       "reference": "জাতীয় মুক্তিযুদ্ধ জাদুঘর"
-     }
-   ]
-   ```
-2. টার্মিনালে রান করুন:
-   ```bash
-   npm run import
-   ```
-
----
-
-## 🤖 সোশ্যাল মিডিয়া অটোমেশন গাইড (Social Media Automation Guide)
-
-### 📌 লাইভ সোর্স ফাইল লিঙ্কসমূহ (Raw URLs):
-* 🖼️ **আজকের পোস্ট রেডি ইমেজ (১০৮০×১০৮০ PNG):**  
-  [https://raw.githubusercontent.com/Royal-Technologies/Royal-History/main/cards/today.png](https://raw.githubusercontent.com/Royal-Technologies/Royal-History/main/cards/today.png)
-
-* 📋 **আজকের পোস্ট ক্যাপশন ও মেটাডাটা (JSON):**  
-  [https://raw.githubusercontent.com/Royal-Technologies/Royal-History/main/cards/today.json](https://raw.githubusercontent.com/Royal-Technologies/Royal-History/main/cards/today.json)
-
----
-
-### ⏰ স্বয়ংক্রিয় আপডেট সময় ও শিডিউল পোস্টিং গাইডলাইন
-
-গিটহাব অ্যাকশনসের মাধ্যমে ফাইল ২টি **প্রতিদিন সকাল ০৬:০৫ টায় (BST / 00:05 GMT)** স্বয়ংক্রিয়ভাবে নতুন ঘটনা ও ডিজাইনে আপডেট হয়।
-
-| আপডেট স্লট | বাংলাদেশ সময় (BST / UTC+6) | আন্তর্জাতিক সময় (GMT / UTC) | অটোমেশন শিডিউল পোস্টিংয়ের আদর্শ সময় |
+| অটোমেশন স্লট | বাংলাদেশ সময় (BST) | আন্তর্জাতিক সময় (UTC) | ওয়ার্কফ্লো |
 |:---|:---|:---|:---|
-| **দৈনিক আপডেট** | **সকাল ০৬:০৫ টা** | **00:05 GMT** | **সকাল ০৮:০০ টা BST (02:00 GMT)** |
+| **দৈনিক মূল আপডেট** | রাত **১২:০৫** | `18:05 UTC` | [`.github/workflows/daily-history.yml`](.github/workflows/daily-history.yml) |
+| **সেফটি চেক ও ব্যাকআপ** | ভোর **০৫:০০** | `23:00 UTC` | [`.github/workflows/daily-history.yml`](.github/workflows/daily-history.yml) |
 
 > [!TIP]
-> **কেন সকাল ৮:০০ টায় শিডিউল করবেন?**  
-> ফাইলটি সকাল ৬:০৫ টায় আপডেট সম্পন্ন হওয়ার পর **সকাল ৮:০০ টায়** সোশ্যাল মিডিয়ায় পোস্ট করলে (Facebook, Instagram, LinkedIn) সবচেয়ে বেশি রিচ ও এঙ্গেজমেন্ট পাওয়া যায়।
+> ভোরের আগেই কার্ড ও ক্যাপশন সম্পূর্ণ প্রস্তুত হয়ে যায়; তাই Make, Zapier বা Buffer-এ **সকাল ০৬:০০ – ০৮:০০ BST** সময়ে অটো-পোস্ট শিডিউল করা সবচেয়ে কার্যকর।
 
 ---
 
-## 📜 লাইসেন্স ও সৌজন্য
+## 🏢 নির্মাতা ও যোগাযোগ (Developed By)
 
-- প্রজেক্ট লাইসেন্স: [MIT License](LICENSE)
-- কপিরাইট ও কারিগরি সহায়তা: [Royal Technologies](https://www.royaltechbd.com/)
+<div align="center">
+
+### **Royal Technologies**
+*Software Development • Web Solutions • Automation Systems*
+
+<br />
+
+| বিবরণ | তথ্য |
+|:---|:---|
+| 🏢 **প্রতিষ্ঠান** | **Royal Technologies** |
+| 📍 **ঠিকানা** | D - 408, Housing Estate, Kushtia -7000 |
+| 📧 **ইমেইল** | [info@royaltechbd.com](mailto:info@royaltechbd.com) |
+| 🌐 **ওয়েবসাইট** | [https://www.royaltechbd.com](https://www.royaltechbd.com) |
+| 📞 **মোবাইল** | [`01552333272`](tel:+8801552333272) |
+
+<br />
+
+<p>
+  <a href="https://www.royaltechbd.com">
+    <img src="https://img.shields.io/badge/Website-www.royaltechbd.com-065f46?style=for-the-badge" alt="Website" />
+  </a>
+  <a href="mailto:info@royaltechbd.com">
+    <img src="https://img.shields.io/badge/Email-info%40royaltechbd.com-D4AF37?style=for-the-badge" alt="Email" />
+  </a>
+  <a href="tel:+8801552333272">
+    <img src="https://img.shields.io/badge/Call-01552333272-0F172A?style=for-the-badge" alt="Call 01552333272" />
+  </a>
+</p>
+
+---
+
+📜 **লাইসেন্স:** [MIT License](LICENSE) &nbsp;•&nbsp; © **Royal Technologies** — *D - 408, Housing Estate, Kushtia -7000*
+
+</div>
