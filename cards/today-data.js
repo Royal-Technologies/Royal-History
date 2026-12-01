@@ -1,6 +1,6 @@
 window.ROYAL_TODAY_HISTORY = {
   "date": "2026-12-01",
-  "cardId": "RH-20261201-BTOZ",
+  "cardId": "RH-20261201-FMBK",
   "dateText": "১ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়",
       "tags": "বিজয়_মাস,মুক্তিযুদ্ধ,১৯৭১,ইতিহাস",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-01T08:27:19.595Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:48",
-      "updated_at": "2026-11-08 04:33:48"
+      "updated_at": "2026-12-01T08:27:19.595Z"
     },
     {
       "id": 2725,
@@ -46,11 +46,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "ইউএস ন্যাশনাল পার্ক সার্ভিস",
       "tags": "রোসা_পার্কস,নাগরিক_অধিকার,বর্ণবাদ_বিরোধী,যুক্তরাষ্ট্র",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-01T08:27:19.595Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:48",
-      "updated_at": "2026-11-08 04:33:48"
+      "updated_at": "2026-12-01T08:27:19.595Z"
     }
   ],
   "uid": "RH-BD-1201-ECB1",
@@ -64,6 +64,6 @@ window.ROYAL_TODAY_HISTORY = {
   "theme": "ottoman-turquoise",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ১ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ মুক্তিযুদ্ধের চূড়ান্ত বিজয়ের মাস শুরু ও রণাঙ্গনে মুক্তিবাহিনীর দুর্বার অগ্রযাত্রা\n“১৯৭১ সালের ১ ডিসেম্বর: বিজয়ের মাস ডিসেম্বরের সূচনায় মুক্তিযোদ্ধারা চারদিক থেকে দখলদার পাকিস্তানি বাহিনীকে পিছু হটতে বাধ্য করেন।”\n✨ তাৎপর্য: মহান বিজয়ের শেষ ধাপ ও পাকিস্তান দখলদারদের পতন ত্বরান্বিত করার সূচনা অধ্যায়।\n\n🔹 ১৯৫৫ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ রোসা পার্কস কর্তৃক বাসে শ্বেতাঙ্গকে আসন ছেড়ে দিতে অস্বীকৃতি ও আমেরিকান সিভিল রাইটস বিপ্লবের সূচনা\n“১৯৫৫ সালের ১ ডিসেম্বর: আলাবামার মন্টগোমারিতে কৃষ্ণাঙ্গ নারী রোসা পার্কস বর্ণবাদী আইন অমান্য করে বাসে আসন না ছাড়ায় মার্টিন লুথার কিংয়ের নেতৃত্বে বিখ্যাত বাস বয়কট আন্দোলন শুরু হয়।”\n✨ তাৎপর্য: নাগরিক অধিকার, বর্ণবাদ বিলোপ ও অহিংস আন্দোলনের বিশ্বখ্যাত ঐতিহাসিক প্রতীক।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261201-BTOZ.png",
-  "generatedAt": "2026-12-01T08:27:19.594Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261201-FMBK.png",
+  "generatedAt": "2026-12-01T11:26:20.872Z"
 };
