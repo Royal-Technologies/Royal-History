@@ -1,6 +1,6 @@
 window.ROYAL_TODAY_HISTORY = {
   "date": "2026-12-13",
-  "cardId": "RH-20261213-2KWH",
+  "cardId": "RH-20261213-TJRH",
   "dateText": "১৩ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "ইউএস সেন্ট্রাল কমান্ড ও বিবিসি",
       "tags": "সাদ্দাম_হোসেন,ইরাক_যুদ্ধ,অপারেশন_রেড_ডন,ইতিহাস",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-13T07:26:17.174Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-13T07:26:17.174Z"
     },
     {
       "id": 2756,
@@ -46,11 +46,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ দলিল",
       "tags": "বুদ্ধিজীবী_হত্যাকাণ্ড,১৯৭১,আলবদর,ট্র্যাজেডি",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-13T07:26:17.174Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-13T07:26:17.174Z"
     }
   ],
   "uid": "RH-WD-1213-6KIT",
@@ -64,6 +64,6 @@ window.ROYAL_TODAY_HISTORY = {
   "theme": "royal-emerald",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ১৩ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ২০০৩ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ ইরাকের তিকরিতে মাটির নিচে গর্ত থেকে মার্কিন সামরিক বাহিনী কর্তৃক সাদ্দাম হোসেনকে জীবিত আটক\n“২০০৩ সালের ১৩ ডিসেম্বর: 'অপারেশন রেড ডন' অভিযানে সাবেক ইরাকি প্রেসিডেন্ট সাদ্দাম হোসেন তিকরিতে আট ফুট গভীর এক সংকীর্ণ মাটির গর্ত থেকে আটক হন।”\n✨ তাৎপর্য: মধ্যপ্রাচ্যের রাজনীতি, ইরাক যুদ্ধ ও আধুনিক সামরিক ইতিহাসের এক নাটকীয় মোড় ঘোরানো অধ্যায়।\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ ঢাকায় দখলদার রাও ফরমান আলীর নেতৃত্বে স্বাধীনতাকামী বুদ্ধিজীবীদের তালিকা প্রণয়ন ও কারফিউ জারি\n“১৯৭১ সালের ১৩ ডিসেম্বর: পরাজয় আসন্ন বুঝতে পেরে জাতিকে মেধাশূন্য করতে আলবদর ও পাকিস্তানি সেনারা বাঙালি বুদ্ধিজীবীদের নির্মম হত্যার নীল নকশা চূড়ান্ত করে।”\n✨ তাৎপর্য: বাঙালি জাতির ওপর চরমতম নারকীয় চক্রান্তের কালো রাত।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261213-2KWH.png",
-  "generatedAt": "2026-12-13T07:26:17.173Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261213-TJRH.png",
+  "generatedAt": "2026-12-13T09:52:42.014Z"
 };
