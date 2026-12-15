@@ -1,6 +1,6 @@
 window.ROYAL_TODAY_HISTORY = {
   "date": "2026-12-15",
-  "cardId": "RH-20261215-L8QR",
+  "cardId": "RH-20261215-22P5",
   "dateText": "১৫ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়",
       "tags": "আত্মসমর্পণ_বার্তা,নিয়াজী,১৯৭১,মুক্তিযুদ্ধ",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-15T13:47:41.515Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-15T13:47:41.515Z"
     },
     {
       "id": 2761,
@@ -46,11 +46,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "ইউএস ন্যাশনাল আর্কাইভস",
       "tags": "বিল_অব_রাইটস,যুক্তরাষ্ট্র,সংবিধান,নাগরিক_অধিকার",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-15T13:47:41.515Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-15T13:47:41.515Z"
     }
   ],
   "uid": "RH-BD-1215-V4DZ",
@@ -64,6 +64,6 @@ window.ROYAL_TODAY_HISTORY = {
   "theme": "ottoman-turquoise",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ১৫ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ পরাজয় নিশ্চিত জেনে দখলদার জেনারেল নিয়াজীর যুদ্ধবিরতি ও নিঃশর্ত আত্মসমর্পণের বার্তা প্রেরণ\n“১৯৭১ সালের ১৫ ডিসেম্বর: মিত্রবাহিনীর বিমান ও কামান হামলায় কোণঠাসা হয়ে পাকিস্তানি সেনাবাহিনীর পূর্বাঞ্চলীয় কমান্ডার জেনারেল নিয়াজী আত্মসমর্পণের বার্তা পাঠায়।”\n✨ তাৎপর্য: মহান বিজয়ের পূর্বাহ্ন ও রক্তক্ষয়ী মুক্তিযুদ্ধের সমাপ্তি নিশ্চিতকরণ।\n\n🔹 ১৭৯১ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ নাগরিক স্বাধীনতার রক্ষাকবচ হিসেবে মার্কিন সংবিধানে ঐতিহাসিক 'বিল অব রাইটস' (Bill of Rights) গৃহীত\n“১৭৯১ সালের ১৫ ডিসেম্বর: প্রথম ১০টি সাংবিধানিক সংশোধনের মাধ্যমে বাকস্বাধীনতা, ধর্মীয় স্বাধীনতা ও সংবাদপত্রের স্বাধীনতার আইনি গ্যারান্টি লাভ করে মার্কিন জনগণ।”\n✨ তাৎপর্য: আধুনিক সাংবিধানিক অধিকার, ব্যক্তি স্বাধীনতা ও গণতন্ত্রের চিরন্তন ভিত্তিপ্রস্তর।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261215-L8QR.png",
-  "generatedAt": "2026-12-15T13:47:41.514Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261215-22P5.png",
+  "generatedAt": "2026-12-15T16:21:48.311Z"
 };
