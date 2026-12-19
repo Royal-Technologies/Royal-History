@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "cardId": "RH-20261219-PX0P",
+  "cardId": "RH-20261219-6OBR",
   "dateText": "১৯ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@
       "reference": "ইউএন ট্রিটি সিরিজ ও ব্রিটিশ ফরেন অফিস",
       "tags": "হংকং,চীন,যুক্তরাজ্য,কূটনীতি,ইতিহাস",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-18T21:46:20.839Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-18T21:46:20.839Z"
     },
     {
       "id": 2769,
@@ -46,11 +46,11 @@
       "reference": "বাংলাদেশ ব্যাংক ইতিহাস ও আর্কাইভ",
       "tags": "বাংলাদেশ_ব্যাংক,অর্থনীতি,পুনর্গঠন,১৯৭১",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-18T21:46:20.839Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-18T21:46:20.839Z"
     }
   ],
   "uid": "RH-WD-1219-DOL1",
@@ -64,6 +64,6 @@
   "theme": "classic-ivory",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ১৯ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ১৯৮৪ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ হংকং হস্তান্তরের ঐতিহাসিক চীন-যুক্তরাজ্য যৌথ ঘোষণা (Sino-British Joint Declaration) স্বাক্ষরিত\n“১৯৮৪ সালের ১৯ ডিসেম্বর: বেইজিংয়ে মার্গারেট থ্যাচার ও ঝাও জিয়াং ১৯৯৭ সালের ১ জুলাই হংকং চীনের কাছে হস্তান্তরের চুক্তি স্বাক্ষর করেন ('এক দেশ, দুই নীতি' কাঠামো)।”\n✨ তাৎপর্য: উপনিবেশবাদের শান্তিপূর্ণ হস্তান্তর ও আধুনিক কূটনীতির সবচেয়ে প্রভাবশালী বহুপাক্ষিক চুক্তি।\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ বাংলাদেশ ব্যাংক ও রাষ্ট্রীয় কোষাগার সুরক্ষিত করে স্বাধীন দেশের অর্থনৈতিক ব্যবস্থার প্রাথমিক রূপরেখা গ্রহণ\n“১৯৭১ সালের ১৯ ডিসেম্বর: যুদ্ধবিধ্বস্ত ব্যাংকিং ও আর্থিক ব্যবস্থার পুনর্গঠনে বিশেষ প্রশাসক নিয়োগ এবং মুদ্রা পাচার রোধে সীমান্ত নিরাপত্তা নিশ্চিত করা হয়।”\n✨ তাৎপর্য: স্বাধীন বাংলাদেশের নিজস্ব সার্বভৌম ব্যাংকিং ও রাজস্ব কাঠামোর প্রথম প্রাতিষ্ঠানিক সূচনা।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261219-PX0P.png",
-  "generatedAt": "2026-12-18T21:46:20.838Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261219-6OBR.png",
+  "generatedAt": "2026-12-19T01:50:23.832Z"
 }
