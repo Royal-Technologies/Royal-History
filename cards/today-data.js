@@ -1,6 +1,6 @@
 window.ROYAL_TODAY_HISTORY = {
   "date": "2026-12-21",
-  "cardId": "RH-20261221-27Y8",
+  "cardId": "RH-20261221-PFI2",
   "dateText": "২১ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "বাংলাদেশ গেজেট ও প্রতিরক্ষা মন্ত্রণালয়",
       "tags": "বীরশ্রেষ্ঠ,মুক্তিযুদ্ধ,বীরত্ব_খেতাব,১৯৭১",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-20T21:20:50.408Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-20T21:20:50.408Z"
     },
     {
       "id": 2774,
@@ -46,11 +46,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "নাসা হিস্ট্রি অফিস",
       "tags": "অ্যাপোলো_৮,চাঁদ,নাসা,মহাকাশ_অভিযান",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-20T21:20:50.408Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-20T21:20:50.408Z"
     }
   ],
   "uid": "RH-BD-1221-MOLN",
@@ -64,6 +64,6 @@ window.ROYAL_TODAY_HISTORY = {
   "theme": "royal-maroon",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ২১ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ মুক্তিযুদ্ধে অসামান্য বীরত্বের জন্য বীরশ্রেষ্ঠ, বীরউত্তম, বীরবিক্রম ও বীরপ্রতীক খেতাব প্রদানের ঐতিহাসিক সিদ্ধান্ত\n“১৯৭১ সালের ২১ ডিসেম্বর: স্বাধীন বাংলাদেশ সরকার মাতৃভূমির স্বাধীনতার জন্য আত্মদানকারী শহীদ ও অসীম সাহসী যোদ্ধাদের সর্বোচ্চ রাষ্ট্রীয় বীরত্ব খেতাবের রূপরেখা গ্রহণ করে।”\n✨ তাৎপর্য: বাঙালির জাতীয় বীরত্ব ও সর্বোচ্চ দেশপ্রেমের রাষ্ট্রীয় স্বীকৃতি।\n\n🔹 ১৯৬৮ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ মানুষকে নিয়ে চাঁদের কক্ষপথে প্রথমবারের মতো ভ্রমণের উদ্দেশ্যে নাসার অ্যাপোলো-৮ মহাকাশযান সফল উৎক্ষেপণ\n“১৯৬৮ সালের ২১ ডিসেম্বর: নভোচারী ফ্রাঙ্ক বোরম্যান, জিম লাভেল ও উইলিয়াম অ্যান্ডার্স প্রথম মানুষ হিসেবে পৃথিবীর মাধ্যাকর্ষণ কাটিয়ে চাঁদের উদ্দেশ্যে রওনা হন।”\n✨ তাৎপর্য: মহাকাশ বিজ্ঞানের ইতিহাসে গভীর মহাকাশে মানুষের প্রথম অভিযাত্রা।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261221-27Y8.png",
-  "generatedAt": "2026-12-20T21:20:50.407Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261221-PFI2.png",
+  "generatedAt": "2026-12-21T01:46:37.312Z"
 };
