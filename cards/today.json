@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "cardId": "RH-20261222-BBHD",
+  "cardId": "RH-20261222-CGNB",
   "dateText": "২২ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@
       "reference": "রোমানিয়ান হিস্ট্রি আর্কাইভ ও রয়টার্স",
       "tags": "চসেস্কু,রোমানিয়া,গণবিপ্লব,কমিউনিজম_পতন",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-22T00:17:16.774Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-22T00:17:16.774Z"
     },
     {
       "id": 2775,
@@ -46,11 +46,11 @@
       "reference": "বাংলাদেশ ক্যাবিনেট ডিভিশন আর্কাইভ",
       "tags": "সচিবালয়,প্রশাসন,১৯৭১,পুনর্গঠন",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-22T00:17:16.774Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-22T00:17:16.774Z"
     }
   ],
   "uid": "RH-WD-1222-K49B",
@@ -64,6 +64,6 @@
   "theme": "andalusian-mihrab",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ২২ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ১৯৮৯ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ রোমানিয়ায় রক্তাক্ত গণঅভ্যুত্থানের মুখে স্বৈরাচার নিকোলাই চসেস্কুর পতন ও কমিউনিস্ট শাসনের অবসান\n“১৯৮৯ সালের ২২ ডিসেম্বর: বুখারেস্টে লক্ষ লক্ষ বিক্ষোভকারীর তোপের মুখে হেলিকপ্টারে পালিয়ে যান চসেস্কু ও তাঁর স্ত্রী এলেনা, যার ফলে ২৪ বছরের স্বৈরশাসনের সমাপ্তি ঘটে।”\n✨ তাৎপর্য: পূর্ব ইউরোপে সোভিয়েত ব্লকের স্বৈরাচার পতনের সবচেয়ে রক্তক্ষয়ী ও নাটকীয় গণবিপ্লব।\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ স্বাধীন বাংলাদেশের রাজধানী ঢাকায় প্রথম পূর্ণাঙ্গ সচিবালয় ও কেন্দ্রীয় প্রশাসন কার্যকর শুরু\n“১৯৭১ সালের ২২ ডিসেম্বর: মুজিবনগর সরকারের নির্দেশে বাংলাদেশ সচিবালয়ে জাতীয় পতাকা উত্তোলন করে দেশের মন্ত্রণালয়গুলোর স্বাভাবিক দাফতরিক কাজ শুরু হয়।”\n✨ তাৎপর্য: স্বাধীন বাংলাদেশের কেন্দ্রীয় প্রশাসনিক ব্যবস্থার আনুষ্ঠানিক যাত্রা।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261222-BBHD.png",
-  "generatedAt": "2026-12-22T00:17:16.731Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261222-CGNB.png",
+  "generatedAt": "2026-12-22T03:39:25.171Z"
 }
