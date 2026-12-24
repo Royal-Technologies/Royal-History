@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "cardId": "RH-20261224-12IO",
+  "cardId": "RH-20261224-VS95",
   "dateText": "২৪ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@
       "reference": "ইউএনএইচসিআর (UNHCR) ও বাংলাদেশ পুনর্বাসন নথিপত্র",
       "tags": "শরণার্থী_প্রত্যাবাসন,১৯৭১,ইতিহাস,পুনর্বাসন",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-23T22:44:34.314Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-23T22:44:34.314Z"
     },
     {
       "id": 2780,
@@ -46,11 +46,11 @@
       "reference": "নাসা হিস্টোরিক্যাল ইমেজ কালেকশন",
       "tags": "আর্থরাইজ,অ্যাপোলো_৮,নাসা,ফটোগ্রাফি,পরিবেশ",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-23T22:44:34.314Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-23T22:44:34.314Z"
     }
   ],
   "uid": "RH-BD-1224-LZCE",
@@ -64,6 +64,6 @@
   "theme": "warm-parchment",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ২৪ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ ভারতে আশ্রয় নেওয়া ১ কোটি শরণার্থীর স্বদেশে ফেরার ঐতিহাসিক প্রত্যাবাসন প্রক্রিয়া শুরু\n“১৯৭১ সালের ২৪ ডিসেম্বর: যুদ্ধের ভয়াবহ গণহত্যা থেকে বাঁচতে ভারতে শরণার্থী শিবিরে থাকা এক কোটি বাঙালি স্বদেশের মাটিতে ফিরে আসার ক্যাম্পেইন শুরু হয়।”\n✨ তাৎপর্য: বিশ্ব ইতিহাসের সবচেয়ে দ্রুততম ও বৃহৎ সফল শরণার্থী পুনর্বাসন কর্মসূচি।\n\n🔹 ১৯৬৮ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ মহাকাশচারী উইলিয়াম অ্যান্ডার্স কর্তৃক চাঁদের দিগন্ত থেকে পৃথিবীর ওঠার অভূতপূর্ব ছবি 'আর্থরাইজ' (Earthrise) ধারণ\n“১৯৬৮ সালের ২৪ ডিসেম্বর ক্রিসমাসের প্রাক্কালে অ্যাপোলো-৮ থেকে চাঁদের ধূসর পৃষ্ঠের ওপর নীল ও সাদা মেঘে ঢাকা পৃথিবীর উদয়ের বিখ্যাত কালার ছবি তোলা হয়।”\n✨ তাৎপর্য: বৈশ্বিক পরিবেশ চেতনা ও আধুনিক মহাকাশ আলোকচিত্রকলার অবিসংবাদিত শ্রেষ্ঠ মাস্টারপিস।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261224-12IO.png",
-  "generatedAt": "2026-12-23T22:44:34.313Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261224-VS95.png",
+  "generatedAt": "2026-12-24T02:59:18.118Z"
 }
