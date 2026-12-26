@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "cardId": "RH-20261226-3ZCD",
+  "cardId": "RH-20261226-CQDM",
   "dateText": "২৬ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@
       "reference": "ইউএসজিএস (USGS) ও রেড ক্রস",
       "tags": "সুনামি,২০০৪,ভূমিকম্প,প্রাকৃতিক_দুর্যোগ,ইতিহাস",
       "priority": 3,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-25T22:39:05.844Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-25T22:39:05.844Z"
     },
     {
       "id": 2784,
@@ -46,11 +46,11 @@
       "reference": "মুক্তিযুদ্ধ জাদুঘর বধ্যভূমি আর্কাইভ",
       "tags": "বধ্যভূমি,যুদ্ধাপরাধ,গণহত্যা,১৯৭১,বিচার",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-25T22:39:05.844Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-25T22:39:05.844Z"
     }
   ],
   "uid": "RH-WD-1226-T9TY",
@@ -64,6 +64,6 @@
   "theme": "midnight-navy",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ২৬ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ২০০৪ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ ভারত মহাসাগরে ৯.১ মাত্রার বিধ্বংসী মেগাথ্রাস্ট ভূমিকম্প ও দানবীয় সুনামিতে ২ লক্ষ ৩০ হাজার মানুষের প্রাণহানি\n“২০০৪ সালের ২৬ ডিসেম্বর: ইন্দোনেশিয়ার সুমাত্রার উপকূলে সাগরের তলদেশে সৃষ্ট ভূমিকম্পের ফলে ১০০ ফুট উঁচু সুনামির ঢেউ ১৪টি দেশের উপকূল তছনছ করে দেয়।”\n✨ তাৎপর্য: আধুনিক মানব ইতিহাসের সবচেয়ে ভয়াবহ ও প্রাণঘাতী সামুদ্রিক সুনামি ট্র্যাজেডি।\n\n🔹 ১৯৭১ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ যুদ্ধাপরাধীদের বিচার ও স্বাধীন বাংলাদেশে আইনি তদন্তের প্রাথমিক প্রস্তুতিমূলক কমিশন গঠন\n“১৯৭১ সালের ২৬ ডিসেম্বর: রাজাকার, আলবদর ও পাকিস্তানি সেনাদের দ্বারা সংঘটিত গণহত্যা ও বধ্যভূমিগুলোর তথ্য-প্রমাণ সংরক্ষণের আনুষ্ঠানিক উদ্যোগ নেওয়া হয়।”\n✨ তাৎপর্য: গণহত্যার বিচার ও ন্যায়বিচার প্রতিষ্ঠার ঐতিহাসিক ভিত্তিপ্রস্তর।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261226-3ZCD.png",
-  "generatedAt": "2026-12-25T22:39:05.843Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261226-CQDM.png",
+  "generatedAt": "2026-12-26T02:43:16.825Z"
 }
