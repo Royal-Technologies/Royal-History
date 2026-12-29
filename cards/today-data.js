@@ -1,6 +1,6 @@
 window.ROYAL_TODAY_HISTORY = {
   "date": "2026-12-29",
-  "cardId": "RH-20261229-D0YG",
+  "cardId": "RH-20261229-HXAN",
   "dateText": "২৯ ডিসেম্বর",
   "eventCount": 2,
   "events": [
@@ -22,11 +22,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "বাংলাদেশ নির্বাচন কমিশন ও জাতীয় রাজনৈতিক ইতিহাস",
       "tags": "নির্বাচন_২০০৮,গণতন্ত্র,সংসদ,বাংলাদেশ",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-29T01:39:40.112Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-29T01:39:40.112Z"
     },
     {
       "id": 2792,
@@ -46,11 +46,11 @@ window.ROYAL_TODAY_HISTORY = {
       "reference": "মঙ্গোলিয়ান হিস্ট্রি একাডেমি",
       "tags": "মঙ্গোলিয়া,স্বাধীনতা,এশিয়া,ইতিহাস",
       "priority": 2,
-      "used_count": 0,
-      "last_used_at": null,
+      "used_count": 1,
+      "last_used_at": "2026-12-29T01:39:40.112Z",
       "is_active": 1,
       "created_at": "2026-11-08 04:33:49",
-      "updated_at": "2026-11-08 04:33:49"
+      "updated_at": "2026-12-29T01:39:40.112Z"
     }
   ],
   "uid": "RH-BD-1229-S8YK",
@@ -64,6 +64,6 @@ window.ROYAL_TODAY_HISTORY = {
   "theme": "royal-emerald",
   "caption": "🏛️ Royal History — ইতিহাসের এই দিনে\n📅 ২৯ ডিসেম্বর — ইতিহাসের পাতায় আজকের স্মরণীয় ঘটনাবলী\n\n🔹 ২০০৮ খ্রিস্টাব্দ [🇧🇩 বাংলাদেশ ইতিহাস]:\n⭐ নবম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত ও দুই বছরের সেনা-সমর্থিত তত্ত্বাবধায়ক সরকারের অবসান\n“২০০৮ সালের ২৯ ডিসেম্বর: ছবিসহ ভোটার তালিকায় রেকর্ড ৮৭% ভোট পড়ে এবং আওয়ামী লীগ নেতৃত্বাধীন মহাজোট বিপুল বিজয় লাভ করে গণতান্ত্রিক ধারায় উত্তরণ ঘটায়।”\n✨ তাৎপর্য: বাংলাদেশে গণতান্ত্রিক সাংবিধানিক ধারাবাহিকতার ঐতিহাসিক প্রত্যাবর্তন।\n\n🔹 ১৯১১ খ্রিস্টাব্দ [🌍 বিশ্ব ইতিহাস]:\n⭐ মঙ্গোলিয়া কর্তৃক চীনের কিং (Qing) সাম্রাজ্য থেকে আনুষ্ঠানিক স্বাধীনতা ঘোষণা ও বোগদ খানাত প্রতিষ্ঠা\n“১৯১১ সালের ২৯ ডিসেম্বর: শিনহাই বিপ্লবের সুযোগে মঙ্গোলিয়ার বৌদ্ধ আধ্যাত্মিক নেতা অষ্টম বোগদ গেগেনকে রাজা ঘোষণা করে সার্বভৌম মঙ্গোলিয়ার জন্ম হয়।”\n✨ তাৎপর্য: মধ্য এশিয়ায় সাম্রাজ্যবাদের পতন ও স্বাধীন মঙ্গোলিয়া রাষ্ট্রের আধুনিক অভ্যুদয়।\n\nওয়েবসাইট ও পূর্ণাঙ্গ আর্কাইভ: https://royal-technologies.github.io/Royal-History/\n\n#RoyalTechnologies #RoyalHistory #OnThisDay #BangladeshHistory #WorldHistory #TodayInHistory #ইতিহাসেরএইদিনে",
   "imageUrl": "https://royal-technologies.github.io/Royal-History/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261229-D0YG.png",
-  "generatedAt": "2026-12-29T01:39:40.111Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-History/cards/RH-20261229-HXAN.png",
+  "generatedAt": "2026-12-29T04:31:57.188Z"
 };
